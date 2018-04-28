@@ -119,6 +119,9 @@ Rebase feature branch on master as single commit:
             adds an empty project.clj file and stubs out the src/ and
             test/ subdirectories. 
 
+    % git push origin feature_000 --force-with-lease
+    [ ... ]
+
 ## Merge
 
 Merge pull request to master:
