@@ -64,6 +64,14 @@ Commit frequently to local feature branch:
 
 Push feature branch to origin repository:
 
+```shell
+% git push -u origin feature_000
+[ ... ]
+To github.com:atomicsauce/skein.git
+ * [new branch]      feature_000 -> feature_000
+Branch feature_000 set up to track remote branch feature_000 from origin.
+```
+
 Create pull request on master for feature branch:
 
 ## Review
