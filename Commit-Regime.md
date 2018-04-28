@@ -74,9 +74,15 @@ Push feature branch to origin repository:
 
 Create pull request on master for feature branch:
 
+    [ On Github site, select feature branch, then click "New Pull Request".
+      Verify that "base:" is set to "master", and "compare:" is set to the feature branch.
+      Add a comment, then click "Create pull request". ]
+
 ## Review
 
 Review pull request for commentary:
+
+
 
 ## Rebase
 
