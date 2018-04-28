@@ -1,5 +1,3 @@
-# Commit Regime
-
 ## Prerequisites
 
 You will need:
@@ -12,15 +10,28 @@ You will need:
 Clone origin repository to create local repository:
 
     % git clone git@github.com:atomicsauce/skein.git asc-skein
-
+    [ ... ]
+    
         % ls -1
         asc-skein
 
     % cd asc-skein
+    
+        % git status
+        On branch master
+        Your branch is up-to-date with 'origin/master'.
+        nothing to commit, working tree clean
 
 ## Branch
 
 Branch from master to create local feature branch:
+
+    % git checkout -b feature_[id]
+    Switched to a new branch 'feature_[id]'
+
+        % git status
+        On branch feature_[id]
+        nothing to commit, working tree clean
 
 ## Code
 
