@@ -1,8 +1,22 @@
 # Commit Regime
 
+## Prerequisites
+
+You will need:
+
+*   A Github account with an SSH key registered.
+*   A command-line installation of a recent version of Git.
+
 ## Clone
 
 Clone origin repository to create local repository:
+
+    % git clone git@github.com:atomicsauce/skein.git asc-skein
+
+        % ls -1
+        asc-skein
+
+    % cd asc-skein
 
 ## Branch
 
