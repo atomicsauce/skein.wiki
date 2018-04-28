@@ -82,11 +82,22 @@ Create pull request on master for feature branch:
 
 Review pull request for commentary:
 
-
+    [ Other developers may leave comments on commits or files using Github's
+      pull request/review functions. Use these comments to adjust your code
+      and push new branch commits until everyone is satisfied. ]
 
 ## Rebase
 
 Rebase feature branch on master as single commit:
+
+    % git pull origin
+    % git rebase -i master
+
+        [ Pick the first (oldest) commit and squash all the other commits
+          into it. Then change the commit message to a one line summary,
+          followed by a blank line, followed by a more complete summary
+          of the changes made, e.g. a proper commit message describing
+          the total activity on the feature branch. ]
 
 ## Merge
 
