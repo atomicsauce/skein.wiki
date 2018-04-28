@@ -122,7 +122,21 @@ Rebase feature branch on master as single commit:
     % git push origin feature_000 --force-with-lease
     [ ... ]
 
+    [ Verify in Github that the rebased feature branch is now
+      showing up in the pull request. ]
+
 ## Merge
 
 Merge pull request to master:
 
+    [ In Github, at the bottom of the pull request, you should see
+      "This branch has no conflicts with the base branch"; select
+      the dropdown arrow and pick "Squash and merge". Review the
+      comment headline and descriptive text one last time, and then
+      select "Confirm squash and merge". Verify that the new commit 
+      is now showing in the master branch. ]
+
+    % git push -d origin feature_000
+    % git checkout master
+    % git branch -D feature_000
+    % git pull
