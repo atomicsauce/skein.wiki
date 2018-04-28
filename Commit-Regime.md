@@ -46,9 +46,10 @@ Commit frequently to local feature branch:
     [feature_000 d0065b7] ... adjusted readme file content.
      1 file changed, 5 insertions(+), 2 deletions(-)
 
+    % touch project.clj
     % mkdir src test
     % touch src/.empty test/.empty
-    % git add src tst
+    % git add project.clj src tst
     % git commit -m '... stubbed out very basic Clojure project structure.'
     [feature_000 26f5805] ... stubbed out very basic Clojure project structure.
      2 files changed, 0 insertions(+), 0 deletions(-)
@@ -98,6 +99,25 @@ Rebase feature branch on master as single commit:
           followed by a blank line, followed by a more complete summary
           of the changes made, e.g. a proper commit message describing
           the total activity on the feature branch. ]
+
+    % git commit --amend --no-edit --date=now
+    [ ... ]
+
+        % git log --oneline --no-decorate
+        e688eb2 Adjust readme and instantiate basic project structure.
+        1687a32 Initial commit
+
+        % git log -1
+        commit e688eb2045e6f9ae7f57267f54fb1e2953ec788c (HEAD -> feature_000)
+        Author: Mike Simpson <mgsimpson@ice-nine.net>
+        Date:   Sat Apr 28 11:44:45 2018 -0700
+
+            Adjust readme and instantiate basic project structure.
+
+            This commit replaces the Github-generated README.md file with
+            a more accurate, but still mostly empty, version; it also
+            adds an empty project.clj file and stubs out the src/ and
+            test/ subdirectories. 
 
 ## Merge
 
