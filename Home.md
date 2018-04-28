@@ -1,3 +1,3 @@
 # Developer Documentation
 
-Commit Regime
+[[Commit Regime|Commit Regime]]
