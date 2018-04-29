@@ -26,11 +26,11 @@ Clone origin repository to create local repository:
 
 Branch from master to create local feature branch:
 
-    % git checkout -b feature_000
-    Switched to a new branch 'feature_000'
+    % git checkout -b feature/req_000
+    Switched to a new branch 'feature/req_000'
 
         % git status
-        On branch feature_000
+        On branch feature/req_000
         nothing to commit, working tree clean
 
 ## Code
@@ -43,7 +43,7 @@ Commit frequently to local feature branch:
 
     % git add README.md
     % git commit -m '... adjusted readme file content.'
-    [feature_000 d0065b7] ... adjusted readme file content.
+    [feature/req_000 d0065b7] ... adjusted readme file content.
      1 file changed, 5 insertions(+), 2 deletions(-)
 
     % touch project.clj
@@ -51,7 +51,7 @@ Commit frequently to local feature branch:
     % touch src/.empty test/.empty
     % git add project.clj src tst
     % git commit -m '... stubbed out very basic Clojure project structure.'
-    [feature_000 26f5805] ... stubbed out very basic Clojure project structure.
+    [feature/req_000 26f5805] ... stubbed out very basic Clojure project structure.
      2 files changed, 0 insertions(+), 0 deletions(-)
      create mode 100644 src/.empty
      create mode 100644 test/.empty
@@ -65,11 +65,11 @@ Commit frequently to local feature branch:
 
 Push feature branch to origin repository:
 
-    % git push -u origin feature_000
+    % git push -u origin feature/req_000
     [ ... ]
     To github.com:atomicsauce/skein.git
-     * [new branch]      feature_000 -> feature_000
-    Branch feature_000 set up to track remote branch feature_000 from origin.
+     * [new branch]      feature/req_000 -> feature/req_000
+    Branch feature/req_000 set up to track remote branch feature/req_000 from origin.
 
         [ Verify new branch showing at https://github.com/atomicsauce/skein. ]
 
@@ -108,7 +108,7 @@ Rebase feature branch on master as single commit:
         1687a32 Initial commit
 
         % git log -1
-        commit e688eb2045e6f9ae7f57267f54fb1e2953ec788c (HEAD -> feature_000)
+        commit e688eb2045e6f9ae7f57267f54fb1e2953ec788c (HEAD -> feature/req_000)
         Author: Mike Simpson <mgsimpson@ice-nine.net>
         Date:   Sat Apr 28 11:44:45 2018 -0700
 
@@ -119,7 +119,7 @@ Rebase feature branch on master as single commit:
             adds an empty project.clj file and stubs out the src/ and
             test/ subdirectories. 
 
-    % git push origin feature_000 --force-with-lease
+    % git push origin feature/req_000 --force-with-lease
     [ ... ]
 
     [ Verify in Github that the rebased feature branch is now
@@ -136,7 +136,7 @@ Merge pull request to master:
       select "Confirm squash and merge". Verify that the new commit 
       is now showing in the master branch. ]
 
-    % git push -d origin feature_000
+    % git push -d origin feature/req_000
     % git checkout master
-    % git branch -D feature_000
+    % git branch -D feature/req_000
     % git pull
