@@ -8,14 +8,18 @@ Some of these tests can and should be performed in your local development enviro
 before you push the branch, to make sure the commit is as clean as possible and to spare
 lots of failed-early builds with your name on them.
 
-## Pre-commit testing.
+## Tests you should run.
+
+(Note that this list may be out of date; the canon list of pipeline tests will be in
+the .circleci/config.yml file.)
 
 Here are the CLI invocations that should run clean (return zero) before pushing:
 
-## Pre-build static analysis.
+### Pre-build static analysis.
 
-    %       - run: lein with-profile testing ancient
-      - run: lein with-profile testing bikeshed
-      - run: lein with-profile testing cljfmt check
-      - run: lein with-profile testing eastwood
-      - run: lein with-profile testing kibit
+    % lein with-profile testing ancient
+    % lein with-profile testing bikeshed
+    % lein with-profile testing cljfmt check
+    % lein with-profile testing eastwood
+    % lein with-profile testing kibit
+
