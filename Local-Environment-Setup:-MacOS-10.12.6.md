@@ -1,4 +1,4 @@
-## Prerequisites
+## Prerequisites.
 
 Recent version JDK:
 
@@ -19,7 +19,7 @@ Homebrew package manager:
     Homebrew 1.6.2
     Homebrew/homebrew-core (git revision c010d8; last commit 2018-04-28)
 
-## Install Leiningen
+## Install Leiningen.
 
     % brew install leiningen
     [ ... ]
@@ -30,3 +30,6 @@ Homebrew package manager:
         % lein --version
         Leiningen 2.8.1 on Java 1.8.0_111 Java HotSpot(TM) 64-Bit Server VM
 
+## Install Emacs.
+
+(TBD)
