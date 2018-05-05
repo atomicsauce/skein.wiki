@@ -91,7 +91,7 @@ Review pull request for commentary:
 
 Rebase feature branch on master as single commit:
 
-    % git pull origin
+    % git pull origin master
     % git rebase -i master
 
         [ Pick the first (oldest) commit and squash all the other commits
