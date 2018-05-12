@@ -1,6 +1,8 @@
 # Build status.
 
-[![CircleCI](https://circleci.com/gh/atomicsauce/skein/tree/master.svg?style=svg)](https://circleci.com/gh/atomicsauce/skein/tree/master)
+| Branch        | Status |
+| ------------- | ------------- |
+| Master        | [![CircleCI](https://circleci.com/gh/atomicsauce/skein/tree/master.svg?style=svg)](https://circleci.com/gh/atomicsauce/skein/tree/master)  |
 
 # Developer documentation.
 
