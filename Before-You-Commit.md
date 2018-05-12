@@ -11,7 +11,7 @@ lots of failed-early builds with your name on them.
 ## Tests you should run.
 
 (Note that this list may be out of date; the canon list of pipeline tests will be in
-the [.circleci/config.yml](../../blob/master/.circleci/config.yml) file.)
+the [.circleci/config.yml](../blob/master/.circleci/config.yml) file.)
 
 Here are the CLI invocations that should run clean (return zero) before pushing:
 
