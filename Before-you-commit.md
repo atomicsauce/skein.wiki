@@ -17,9 +17,12 @@ Here are the CLI invocations that should run clean (return zero) before pushing:
 
 ### Pre-build static analysis.
 
-    % lein with-profile testing ancient
-    % lein with-profile testing bikeshed
-    % lein with-profile testing cljfmt check
-    % lein with-profile testing eastwood
-    % lein with-profile testing kibit
+    % lein with-profile prebuild ancient
+    % lein with-profile prebuild bikeshed
+    % lein with-profile prebuild cljfmt check
+    % lein with-profile prebuild eastwood
+    % lein with-profile prebuild kibit
 
+### Pre-build unit testing.
+
+    % lein with-profile prebuild unit
