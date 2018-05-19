@@ -26,4 +26,4 @@ Here are the CLI invocations that should run clean (return zero) before pushing:
 ### Pre-build unit testing.
 
     % lein with-profile prebuild unit
-    % lein with-profile prebuild cloverage
+    % lein with-profile prebuild cloverage --fail-threshold 85
